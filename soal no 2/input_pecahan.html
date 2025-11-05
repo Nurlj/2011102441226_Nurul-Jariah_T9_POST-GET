@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Input Jumlah Uang dan Hitung Pecahan</title>
+</head>
+
+<body>
+    <h1>Hitung Pecahan Uang Tunai</h1>
+    <form method="post" action="proses_pecahan.php">
+        <label for="jumlah_uang">Masukkan Jumlah Uang yang Diambil (Rp.):</label>
+        <input type="number" name="jumlah_uang" id="jumlah_uang" required min="50" step="50"
+            placeholder="Contoh: 1575250">
+        <br><br>
+
+        <input type="submit" name="submit" value="Hitung Pecahan">
+        <input type="reset" name="reset" value="Reset Input">
+    </form>
+
+    <p style="margin-top: 20px;">Pecahan yang tersedia: Rp 100.000, Rp 50.000, Rp 20.000, Rp 5.000, Rp 100, dan Rp 50.
+    </p>
+</body>
+
+</html>
